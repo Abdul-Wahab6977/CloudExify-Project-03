@@ -153,7 +153,7 @@ Then open **http://localhost:5500** in your browser. That's it — no `npm insta
 ## ☁️ Deploying to Vercel
 
 1. Push this repository to GitHub.
-2. Go to **[vercel.com](https://vercel.com)** → sign in with GitHub.
+2. Go to **[vercel.com](https://cloud-exify-project-03.vercel.app)** → sign in with GitHub.
 3. **Add New Project** → import this repository.
 4. Framework preset: **Other** *(static site — no build command needed)*.
 5. Click **Deploy** 🚀
@@ -202,7 +202,7 @@ Every subsequent `git push` auto-redeploys the live link.
 | **Registration Number** | CX-INT-2026-GEN-0191 |
 | **Build Track Chosen** | Luxury Dental |
 | **Signature Feature(s)** | Animated stats counter · Appointment booking modal · Live service filter · Draggable before/after slider |
-| **Live Vercel Link** | _[paste after deployment]_ |
+| **Live Vercel Link** | https://cloud-exify-project-03.vercel.app |
 | **GitHub Repository** | `https://github.com/Abdul-Wahab6977/CloudExify-Project-03.git` |
 
 All patient names, testimonials, pricing, address and credentials are
@@ -210,7 +210,7 @@ fictional placeholder content written for this assignment.
 
 **Submission message to PM:**
 ```
-CX-INT-2026-GEN-0191 Web Project 3 Done — GitHub: https://github.com/Abdul-Wahab6977/CloudExify-Project-03.git | Live: [vercel link]
+CX-INT-2026-GEN-0191 Web Project 3 Done — GitHub: https://github.com/Abdul-Wahab6977/CloudExify-Project-03.git | Live: https://cloud-exify-project-03.vercel.app
 ```
 
 </details>
@@ -229,8 +229,8 @@ build on for learning purposes.
 Abdul Wahab
 🎓 CloudExify Summer Internship 2026 — Full Stack Web Development
 
-[![GitHub]https://github.com/Abdul-Wahab6977/CloudExify-Project-03.git
-[![LinkedIn]https://www.linkedin.com/abdul-wahab-304091408
+[GitHub]https://github.com/Abdul-Wahab6977/CloudExify-Project-03.git
+[LinkedIn]https://www.linkedin.com/in/abdul-wahab-304091408
 
 <br>
 
