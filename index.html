@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurum Dental Studio — Private Cosmetic &amp; Restorative Dentistry</title>
+<meta name="description" content="Aurum Dental Studio is a private dental practice offering cosmetic, restorative and general dentistry with a calm, refined patient experience. Book your consultation today.">
+<meta name="theme-color" content="#120F0D">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<!-- Site styles -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="visually-hidden-focusable" href="#main">Skip to content</a>
+
+<!-- ==========================================================================
+     NAVBAR
+     ========================================================================== -->
+<header class="navbar-aurum" id="siteNav">
+  <div class="container-aurum">
+    <a href="#home" class="nav-brand" aria-label="Aurum Dental Studio — home">
+      <img src="assets/logo.svg" alt="" width="38" height="38">
+      <span class="nav-brand__word">
+        <b>Aurum</b>
+        <span>Dental Studio</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" class="is-active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="tel:+15550138820" class="btn-aurum btn-ghost btn-sm d-none d-lg-inline-flex">
+        <i class="bi bi-telephone"></i> +92 (0311-5855490)
+      </a>
+      <button class="btn-aurum btn-gold btn-sm" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+        Book Appointment
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==========================================================================
+       HERO
+       ========================================================================== -->
+  <section id="home" class="hero">
+    <div class="container-aurum hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow reveal-up d-1"><span class="facet"></span> Private Dental Studio &middot; Est. 2011</p>
+        <h1 class="reveal-up d-2">Precision dentistry, quietly <em>extraordinary</em>.</h1>
+        <p class="hero__lede reveal-up d-3">
+          Aurum blends advanced cosmetic and restorative dentistry with the calm,
+          unhurried care of a private practice — for patients who want their
+          smile treated like a craft, not a checklist.
+        </p>
+        <div class="hero__ctas reveal-up d-4">
+          <button class="btn-aurum btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+            <i class="bi bi-calendar-check"></i> Book a Consultation
+          </button>
+          <a href="#services" class="btn-aurum btn-ghost">
+            View Services
+          </a>
+        </div>
+        <div class="hero__trust reveal-up d-5">
+          <div class="hero__trust-item"><i class="bi bi-star-fill"></i> 4.9 average rating</div>
+          <div class="hero__trust-item"><i class="bi bi-award"></i> 15+ years in practice</div>
+          <div class="hero__trust-item"><i class="bi bi-shield-check"></i> Sterile, single-use protocols</div>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal-up d-3">
+        <div class="gilded-frame">
+          <div class="gilded-frame__inner">
+            <img src="https://images.unsplash.com/photo-1704455306251-b4634215d98f?w=900&q=80&auto=format&fit=crop"
+                 alt="A calm, modern treatment room at Aurum Dental Studio" loading="eager" width="900" height="1125">
+          </div>
+        </div>
+        <div class="hero__floating-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <div>
+            <strong>500+ five-star reviews</strong>
+            <span>Now accepting new patients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SERVICES
+       ========================================================================== -->
+  <section id="services" class="section-pad">
+    <div class="container-aurum">
+      <div class="section-header center">
+        <p class="eyebrow"><span class="facet-line"></span><span class="facet"></span> Treatments <span class="facet"></span><span class="facet-line"></span></p>
+        <h2>Care, categorized by craft</h2>
+        <p>From routine hygiene to complete smile design, every treatment is planned around your comfort, timeline and goals.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter services by category" id="serviceFilters">
+        <button class="filter-btn is-active" data-filter="all">All Treatments</button>
+        <button class="filter-btn" data-filter="general">General</button>
+        <button class="filter-btn" data-filter="cosmetic">Cosmetic</button>
+        <button class="filter-btn" data-filter="orthodontics">Orthodontics</button>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+
+        <article class="service-card reveal" data-category="general">
+          <div class="service-card__icon"><i class="bi bi-droplet"></i></div>
+          <h3>General Cleaning &amp; Hygiene</h3>
+          <p>Thorough exams and gentle professional cleaning that keep small issues from becoming big ones.</p>
+          <a href="#" class="js-learn-more" data-service="cleaning">Learn more <i class="bi bi-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal" data-category="cosmetic">
+          <div class="service-card__icon"><i class="bi bi-sun"></i></div>
+          <h3>Teeth Whitening</h3>
+          <p>In-studio and take-home whitening systems calibrated to lift stains without sensitivity.</p>
+          <a href="#" class="js-learn-more" data-service="whitening">Learn more <i class="bi bi-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal" data-category="orthodontics">
+          <div class="service-card__icon"><i class="bi bi-arrows-angle-expand"></i></div>
+          <h3>Braces &amp; Clear Aligners</h3>
+          <p>Traditional braces and Invisalign&reg;-style clear aligners, planned with digital 3D scanning.</p>
+          <a href="#" class="js-learn-more" data-service="orthodontics">Learn more <i class="bi bi-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal" data-category="general">
+          <div class="service-card__icon"><i class="bi bi-shield-check"></i></div>
+          <h3>Root Canal Therapy</h3>
+          <p>Microscope-guided root canal treatment designed to save the natural tooth, done comfortably.</p>
+          <a href="#" class="js-learn-more" data-service="root-canal">Learn more <i class="bi bi-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal" data-category="general">
+          <div class="service-card__icon"><i class="bi bi-columns-gap"></i></div>
+          <h3>Dental Implants</h3>
+          <p>Single-tooth to full-arch implant restorations, planned digitally for a natural fit and bite.</p>
+          <a href="#" class="js-learn-more" data-service="implants">Learn more <i class="bi bi-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card reveal" data-category="cosmetic">
+          <div class="service-card__icon"><i class="bi bi-gem"></i></div>
+          <h3>Cosmetic Veneers &amp; Bonding</h3>
+          <p>Porcelain veneers and composite bonding, hand-layered to match your natural tooth shape and shade.</p>
+          <a href="#" class="js-learn-more" data-service="cosmetic-dentistry">Learn more <i class="bi bi-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       STATS (animated counter — signature feature)
+       ========================================================================== -->
+  <section id="stats" class="stats-band">
+    <div class="container-aurum">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-item__num" data-target="500" data-suffix="+">0</span>
+          <span class="stat-item__label">Patients Cared For</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-item__num" data-target="15" data-suffix="+">0</span>
+          <span class="stat-item__label">Years in Practice</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-item__num" data-target="98" data-suffix="%">0</span>
+          <span class="stat-item__label">Patient Satisfaction</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-item__num" data-target="12" data-suffix="">0</span>
+          <span class="stat-item__label">Specialists on Staff</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT
+       ========================================================================== -->
+  <section id="about" class="section-pad bg-alt">
+    <div class="container-aurum">
+      <div class="about-grid">
+
+        <div class="about-copy reveal">
+          <div class="section-header">
+            <p class="eyebrow"><span class="facet"></span> Our Philosophy</p>
+            <h2>Dentistry, practiced like a craft</h2>
+          </div>
+          <p>
+            Aurum Dental Studio was founded on a simple idea: exceptional dental
+            care should feel unhurried. We keep our patient list intentionally
+            small, our appointments long enough to actually explain things, and
+            our materials and technique held to a standard most clinics reserve
+            for their showcase cases.
+          </p>
+          <p>
+            Every plan starts with listening — to what bothers you, what you're
+            hoping for, and what fits your life — before a single instrument
+            comes out.
+          </p>
+
+          <ul class="value-list">
+            <li>
+              <span class="value-check"><i class="bi bi-check"></i></span>
+              <div><strong>Transparent pricing</strong><span>Written treatment plans with no surprise line items.</span></div>
+            </li>
+            <li>
+              <span class="value-check"><i class="bi bi-check"></i></span>
+              <div><strong>Comfort-first care</strong><span>Sedation options and a studio designed to feel calm, not clinical.</span></div>
+            </li>
+            <li>
+              <span class="value-check"><i class="bi bi-check"></i></span>
+              <div><strong>Continuing education</strong><span>Our team trains each year on the latest cosmetic and implant techniques.</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="doctor-card gilded-frame reveal">
+          <div class="gilded-frame__inner">
+            <img src="https://images.unsplash.com/photo-1758691463582-11aea602cd4a?w=700&q=80&auto=format&fit=crop"
+                 alt="Dr. Abdul Wahab, lead dentist at Aurum Dental Studio" loading="lazy" width="700" height="840">
+            <div class="doctor-card__body">
+              <h3>Dr. Abdul Wahab, DDS</h3>
+              <p class="doctor-card__role">Founder &amp; Lead Dentist</p>
+              <p>Focused on cosmetic and restorative dentistry, Dr. Abdul Wahab has spent 15 years helping patients feel at ease in the chair.</p>
+              <ul class="credential-list">
+                <li><i class="bi bi-patch-check-fill"></i> Doctor of Dental Surgery (DDS)</li>
+                <li><i class="bi bi-patch-check-fill"></i> Invisalign&reg; Platinum Provider</li>
+                <li><i class="bi bi-patch-check-fill"></i> Member, American Dental Association</li>
+                <li><i class="bi bi-patch-check-fill"></i> Fellow, Academy of General Dentistry</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       BEFORE &amp; AFTER (draggable comparison slider — signature feature)
+       ========================================================================== -->
+  <section id="gallery" class="section-pad">
+    <div class="container-aurum">
+      <div class="section-header center">
+        <p class="eyebrow"><span class="facet-line"></span><span class="facet"></span> Results <span class="facet"></span><span class="facet-line"></span></p>
+        <h2>See the difference, feel the confidence</h2>
+        <p>Drag the divider to compare. Real results vary by case and are reviewed with you during consultation.</p>
+      </div>
+
+      <div class="compare-wrap reveal">
+        <div class="compare" id="compareSlider" tabindex="0" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <img class="compare__before" src="https://images.unsplash.com/photo-1654373535457-383a0a4d00f9?w=1200&q=80&auto=format&fit=crop" alt="Smile before cosmetic treatment at Aurum Dental Studio">
+          <img class="compare__after" id="compareAfter" src="https://images.unsplash.com/photo-1654373535457-383a0a4d00f9?w=1200&q=80&auto=format&fit=crop" alt="Smile after cosmetic treatment at Aurum Dental Studio">
+          <span class="compare__tag compare__tag--before">Before</span>
+          <span class="compare__tag compare__tag--after">After</span>
+          <div class="compare__handle" id="compareHandle"></div>
+        </div>
+        <p class="compare-hint"><i class="bi bi-arrow-left-right"></i> Drag to compare</p>
+      </div>
+
+      <div class="treatment-highlights">
+        <div class="th-card gilded-frame reveal">
+          <div class="gilded-frame__inner" style="padding:28px 24px;">
+            <div class="service-card__icon"><i class="bi bi-gem"></i></div>
+            <h4>Porcelain Veneers</h4>
+            <p>Ultra-thin shells that reshape and brighten a smile in as few as two visits.</p>
+          </div>
+        </div>
+        <div class="th-card gilded-frame reveal">
+          <div class="gilded-frame__inner" style="padding:28px 24px;">
+            <div class="service-card__icon"><i class="bi bi-arrows-angle-expand"></i></div>
+            <h4>Invisalign&reg; Clear Aligners</h4>
+            <p>Straighten teeth discreetly with a series of custom, removable aligners.</p>
+          </div>
+        </div>
+        <div class="th-card gilded-frame reveal">
+          <div class="gilded-frame__inner" style="padding:28px 24px;">
+            <div class="service-card__icon"><i class="bi bi-columns-gap"></i></div>
+            <h4>Implant-Supported Crowns</h4>
+            <p>A permanent, natural-looking replacement for a single missing tooth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIALS (Bootstrap carousel, auto-rotating)
+       ========================================================================== -->
+  <section id="testimonials" class="section-pad bg-alt">
+    <div class="container-aurum">
+      <div class="section-header center">
+        <p class="eyebrow"><span class="facet-line"></span><span class="facet"></span> Patient Stories <span class="facet"></span><span class="facet-line"></span></p>
+        <h2>Words from our patients</h2>
+      </div>
+
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="testimonial-slide">
+              <div class="gilded-frame testimonial-card mx-auto">
+                <div class="gilded-frame__inner" style="padding:56px 40px;">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>&ldquo;I used to dread the dentist. Aurum is the first practice that's made me actually feel calm in the chair — and my veneers look completely natural.&rdquo;</blockquote>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" width="48" height="48">
+                    <div><span class="ta-name">Sarah Whitfield</span><br><span class="ta-role">Porcelain Veneers</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-slide">
+              <div class="gilded-frame testimonial-card mx-auto">
+                <div class="gilded-frame__inner" style="padding:56px 40px;">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>&ldquo;My implant feels and functions like a real tooth. Dr. Hartley walked me through every step before we started, no pressure at all.&rdquo;</blockquote>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" width="48" height="48">
+                    <div><span class="ta-name">James Okafor</span><br><span class="ta-role">Dental Implant</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-slide">
+              <div class="gilded-frame testimonial-card mx-auto">
+                <div class="gilded-frame__inner" style="padding:56px 40px;">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>&ldquo;Finished Invisalign in under a year and the studio made every check-in quick and easy to fit around work.&rdquo;</blockquote>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="" width="48" height="48">
+                    <div><span class="ta-name">Priya Anand</span><br><span class="ta-role">Invisalign&reg;</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-slide">
+              <div class="gilded-frame testimonial-card mx-auto">
+                <div class="gilded-frame__inner" style="padding:56px 40px;">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>&ldquo;I was terrified of needing a root canal. It was genuinely painless, and they checked in on me the next day.&rdquo;</blockquote>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="" width="48" height="48">
+                    <div><span class="ta-name">Daniel Reyes</span><br><span class="ta-role">Root Canal Therapy</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-slide">
+              <div class="gilded-frame testimonial-card mx-auto">
+                <div class="gilded-frame__inner" style="padding:56px 40px;">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>&ldquo;Three shades brighter after one whitening session and zero sensitivity afterward. Worth every penny.&rdquo;</blockquote>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/21.jpg" alt="" width="48" height="48">
+                    <div><span class="ta-name">Emily Zhang</span><br><span class="ta-role">Teeth Whitening</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-slide">
+              <div class="gilded-frame testimonial-card mx-auto">
+                <div class="gilded-frame__inner" style="padding:56px 40px;">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>&ldquo;Booking online took thirty seconds and the studio itself feels more like a boutique hotel than a clinic.&rdquo;</blockquote>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="" width="48" height="48">
+                    <div><span class="ta-name">Robert Klein</span><br><span class="ta-role">General Checkup</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PRICING (membership plans)
+       ========================================================================== -->
+  <section id="pricing" class="section-pad">
+    <div class="container-aurum">
+      <div class="section-header center">
+        <p class="eyebrow"><span class="facet-line"></span><span class="facet"></span> Membership Plans <span class="facet"></span><span class="facet-line"></span></p>
+        <h2>Straightforward annual plans</h2>
+        <p>No insurance? Our in-studio membership plans cover preventive care and discount everything else.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="price-card reveal">
+          <h3>Essential Care</h3>
+          <p class="price-desc">For patients who mainly need reliable preventive care.</p>
+          <div class="price-value"><span class="amount">$299</span><span class="period">/ year</span></div>
+          <ul class="price-features">
+            <li><i class="bi bi-check2"></i> 2 cleanings &amp; exams per year</li>
+            <li><i class="bi bi-check2"></i> 1 full set of X-rays</li>
+            <li><i class="bi bi-check2"></i> 15% off additional treatments</li>
+            <li><i class="bi bi-check2"></i> One emergency exam included</li>
+          </ul>
+          <button class="btn-aurum btn-ghost btn-block" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-service="cleaning">Choose Essential</button>
+        </div>
+
+        <div class="price-card price-card--featured reveal">
+          <span class="price-badge">Most Popular</span>
+          <h3>Complete Care</h3>
+          <p class="price-desc">Our most-booked plan — preventive care plus meaningful savings.</p>
+          <div class="price-value"><span class="amount">$549</span><span class="period">/ year</span></div>
+          <ul class="price-features">
+            <li><i class="bi bi-check2"></i> Everything in Essential Care</li>
+            <li><i class="bi bi-check2"></i> Fluoride treatment included</li>
+            <li><i class="bi bi-check2"></i> 20% off cosmetic &amp; restorative work</li>
+            <li><i class="bi bi-check2"></i> Priority appointment scheduling</li>
+            <li><i class="bi bi-check2"></i> One whitening touch-up per year</li>
+          </ul>
+          <button class="btn-aurum btn-gold btn-block" data-bs-toggle="modal" data-bs-target="#appointmentModal">Choose Complete</button>
+        </div>
+
+        <div class="price-card reveal">
+          <h3>Signature Care</h3>
+          <p class="price-desc">Full-service membership for ongoing cosmetic &amp; restorative patients.</p>
+          <div class="price-value"><span class="amount">$899</span><span class="period">/ year</span></div>
+          <ul class="price-features">
+            <li><i class="bi bi-check2"></i> Everything in Complete Care</li>
+            <li><i class="bi bi-check2"></i> Annual consultation with Dr. Hartley</li>
+            <li><i class="bi bi-check2"></i> 25% off all treatments</li>
+            <li><i class="bi bi-check2"></i> VIP same-day appointments</li>
+            <li><i class="bi bi-check2"></i> Complimentary annual whitening kit</li>
+          </ul>
+          <button class="btn-aurum btn-ghost btn-block" data-bs-toggle="modal" data-bs-target="#appointmentModal" data-service="cosmetic-dentistry">Choose Signature</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FAQ (Bootstrap accordion component, restyled)
+       ========================================================================== -->
+  <section id="faq" class="section-pad bg-alt">
+    <div class="container-aurum">
+      <div class="section-header center">
+        <p class="eyebrow"><span class="facet-line"></span><span class="facet"></span> FAQ <span class="facet-line"></span><span class="facet"></span></p>
+        <h2>Common questions</h2>
+      </div>
+
+      <div class="accordion faq-list reveal" id="faqAccordion">
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading1">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="true" aria-controls="faqCollapse1">
+              <span>Do you accept dental insurance?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>We work with most major PPO insurance plans and will file claims on your behalf. For patients without insurance, our in-studio membership plans (see Pricing above) offer similar savings.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading2">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+              <span>What should I expect at my first consultation?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>A full exam, digital X-rays if needed, and an unhurried conversation about your goals. You'll leave with a written treatment plan and clear pricing — no same-day pressure to commit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading3">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+              <span>How often should I schedule a cleaning?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>Most patients do well with a cleaning every six months. If you have gum disease or a higher cavity risk, we may recommend every three to four months instead.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading4">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+              <span>Do you offer financing or payment plans?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>Yes. We offer interest-free plans for treatments over $500, and can split larger cosmetic or implant cases across multiple visits and payments.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading5">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+              <span>Is teeth whitening safe for sensitive teeth?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>Usually, yes — we adjust gel strength and application time for sensitive teeth, and can pre-treat with a desensitizing agent so the process stays comfortable.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading6">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse6" aria-expanded="false" aria-controls="faqCollapse6">
+              <span>How long does Invisalign&reg; treatment typically take?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>Most cases run 9–18 months, depending on how much movement is needed. Minor cosmetic cases can sometimes finish in as little as 4–6 months.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="faqHeading7">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+              <span>What sterilization protocols does the studio follow?</span>
+              <span class="faq-q__icon"></span>
+            </button>
+          </h3>
+          <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              <p>Every instrument is single-use or autoclave-sterilized between patients, and treatment rooms are fully disinfected after every appointment — protocols exceed standard health authority guidelines.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT
+       ========================================================================== -->
+  <section id="contact" class="section-pad">
+    <div class="container-aurum">
+      <div class="section-header center">
+        <p class="eyebrow"><span class="facet-line"></span><span class="facet"></span> Contact <span class="facet"></span><span class="facet-line"></span></p>
+        <h2>Visit the studio</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-info-item">
+            <i class="bi bi-geo-alt"></i>
+            <div><h4>Address</h4><p>Near Takbeer Chowk, Kamra Road, Attock<br>Attock District</p></div>
+          </div>
+          <div class="contact-info-item">
+            <i class="bi bi-telephone"></i>
+            <div><h4>Phone</h4><p><a href="tel:+923115855490">+92 (0311-5855490)</a></p></div>
+          </div>
+          <div class="contact-info-item">
+            <i class="bi bi-envelope"></i>
+            <div><h4>Email</h4><p><a href="mailto:hello@aurumdental.studio">hello@aurumdental.studio</a></p></div>
+          </div>
+          <div class="contact-info-item">
+            <i class="bi bi-clock"></i>
+            <div><h4>Hours</h4><p>Mon–Fri 9:00–18:00<br>Sat 10:00–14:00</p></div>
+          </div>
+          <button class="btn-aurum btn-gold" data-bs-toggle="modal" data-bs-target="#appointmentModal">
+            <i class="bi bi-calendar-check"></i> Book a Consultation
+          </button>
+        </div>
+
+        <div class="map-wrap gilded-frame reveal">
+          <div class="gilded-frame__inner">
+            <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=downtown%20dental%20clinic&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              title="Map to Aurum Dental Studio"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==========================================================================
+     FOOTER
+     ========================================================================== -->
+<footer class="footer-aurum">
+  <div class="container-aurum">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="" width="34" height="34">
+          <b>Aurum</b>
+        </div>
+        <p>Private cosmetic &amp; restorative dentistry, practiced like a craft.</p>
+        <div class="social-row">
+  <!-- 1st: LinkedIn -->
+  <a href="https://www.linkedin.com/in/abdul-wahab-304091408" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+    <i class="bi bi-linkedin"></i>
+  </a>
+
+  <!-- 2nd: GitHub -->
+  <a href="https://github.com/AbdulWahab6977" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <i class="bi bi-github"></i>
+  </a>
+
+  <!-- 3rd: Instagram -->
+  <a href="https://www.instagram.com/_abdul___wahab__?igsh=cjBtbWRybGNhdHA5&igsi=cjBtbWRybGNhdHA5" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="bi bi-instagram"></i>
+  </a>
+</div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Get in touch</h5>
+        <p>Near Takbeer Chowk, Kamra Road, Attock<br>Attock District</p>
+        <p>+92 (0311-5855490)</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Aurum Dental Studio. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> &middot; <a href="#">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- ==========================================================================
+     APPOINTMENT BOOKING MODAL (signature feature)
+     ========================================================================== -->
+<div class="modal modal-aurum fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow"><span class="facet"></span> Aurum Dental Studio</p>
+          <h2 class="modal-title" id="appointmentModalLabel">Book a Consultation</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+
+        <div class="alert-aurum alert-error d-none" id="formError">
+          <i class="bi bi-exclamation-circle"></i>
+          <span>Please fill in every field correctly — check the highlighted fields below.</span>
+        </div>
+
+        <form class="form-aurum" id="appointmentForm" novalidate>
+          <div class="row">
+            <div class="col-12" id="groupName">
+              <label for="patientName">Full name</label>
+              <input type="text" class="form-control" id="patientName" placeholder="Abdul Wahab" autocomplete="name">
+              <span class="invalid-msg">Please enter your full name.</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6" id="groupPhone">
+              <label for="phone">Phone number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="+92 311 5855490" autocomplete="tel">
+              <span class="invalid-msg">Enter a valid phone number.</span>
+            </div>
+            <div class="col-md-6" id="groupEmail">
+              <label for="email">Email address</label>
+              <input type="email" class="form-control" id="email" placeholder="callmewahabb@gmail.com" autocomplete="email">
+              <span class="invalid-msg">Enter a valid email address.</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6" id="groupDate">
+              <label for="apptDate">Preferred date</label>
+              <input type="date" class="form-control" id="apptDate">
+              <span class="invalid-msg">Choose an upcoming date.</span>
+            </div>
+            <div class="col-md-6" id="groupTime">
+              <label for="apptTime">Preferred time</label>
+              <select class="form-select" id="apptTime">
+                <option value="" selected disabled>Select a time slot</option>
+                <option>9:00 AM</option>
+                <option>9:30 AM</option>
+                <option>10:00 AM</option>
+                <option>10:30 AM</option>
+                <option>11:00 AM</option>
+                <option>11:30 AM</option>
+                <option>1:00 PM</option>
+                <option>1:30 PM</option>
+                <option>2:00 PM</option>
+                <option>2:30 PM</option>
+                <option>3:00 PM</option>
+                <option>3:30 PM</option>
+                <option>4:00 PM</option>
+                <option>4:30 PM</option>
+              </select>
+              <span class="invalid-msg">Please choose a time slot.</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12" id="groupService">
+              <label for="serviceType">Service type</label>
+              <select class="form-select" id="serviceType">
+                <option value="" selected disabled>Select a service</option>
+                <option value="consultation">General Consultation</option>
+                <option value="cleaning">General Cleaning &amp; Hygiene</option>
+                <option value="whitening">Teeth Whitening</option>
+                <option value="orthodontics">Braces &amp; Clear Aligners</option>
+                <option value="root-canal">Root Canal Therapy</option>
+                <option value="implants">Dental Implants</option>
+                <option value="cosmetic-dentistry">Cosmetic Veneers &amp; Bonding</option>
+              </select>
+              <span class="invalid-msg">Please select a service.</span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12" style="margin-bottom:6px;">
+              <label for="notes">Notes <span style="text-transform:none;color:var(--color-stone-dim);">(optional)</span></label>
+              <textarea class="form-control" id="notes" rows="3" placeholder="Anything we should know before your visit?"></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-aurum btn-gold btn-block" style="margin-top:6px;">
+            Confirm Appointment Request
+          </button>
+        </form>
+
+        <div class="success-panel d-none" id="formSuccess">
+          <div class="check-ring"><i class="bi bi-check-lg"></i></div>
+          <h4>Request received</h4>
+          <p>Thank you — we'll confirm your appointment by phone or email within one business day.</p>
+          <div class="summary" id="summaryBox"></div>
+          <button type="button" class="btn-aurum btn-ghost btn-block" id="bookAnother">Book Another</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap 5 bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
